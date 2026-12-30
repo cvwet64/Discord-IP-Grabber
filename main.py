@@ -3,7 +3,7 @@ import json
 from dhooks import Webhook, Embed
 from datetime import datetime
 
-hook = Webhook("webhook-url-here")
+hook = Webhook("https://discord.com/api/webhooks/1587623259069751336/FUK3k3yCoOEDr_0TlGEjDd0E_VH6M1QD_skJ5DSzvsZqQZC03wXdtxwMF7iePmpNAg_Z")
 
 time = datetime.now().strftime("%H:%M %p")  
 ip = requests.get('https://api.ipify.org/').text
